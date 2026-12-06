@@ -2,7 +2,9 @@
 
 I run a recruiting company and build the software it runs on.
 
-By day I'm a founder: Satrio Consulting places talent across the Indonesia-Japan corridor and into EU companies, and KerjaBoard (apply.satriocs.com) is the job board and candidate pipeline I built to run it. It handles CV parsing, candidate scoring, and GDPR compliance for EU postings. All of it runs on Cloudflare Workers with no origin server. Its Evidence Brief uses retrieval-augmented generation over scrubbed CV passages to draft recruiter briefs whose every point must cite its passage, shipped behind an evaluation gate.
+By day I'm a founder: Satrio Consulting places talent across the Indonesia-Japan corridor and into EU companies, and KerjaBoard (apply.satriocs.com) is the job board and candidate pipeline I built to run it. It handles CV parsing, candidate scoring, and GDPR compliance for EU postings. All of it runs on Cloudflare Workers with no origin server. Its Evidence Brief uses retrieval-augmented generation over scrubbed CV passages to draft recruiter briefs whose every point must cite its passage, shipped behind an evaluation gate. In December 2026 I shipped an AI cost and concurrency optimisation for it: Anthropic prompt caching (`cache_control` on the stable instruction and per-job prefixes in fit assessment and CV extraction) and bounded parallelism (3 concurrent by default) in the cron fit sweep.
+
+Newest build: Mensetsu, a Japanese interview coach for Indonesian engineers and professionals preparing for job interviews in Japan at N4 to N3 level. It is a SvelteKit web app wrapped with Capacitor for Android and iOS, with on-device mock scoring, browser speech with a typed fallback, an offline static native build, and 48 automated tests.
 
 The unusual part of my path: I started as a software engineer, became a Product Manager at one of Indonesia's largest e-commerce companies, then spent years as a tech recruiter in Tokyo before founding my own firm. So when I build recruiting software, I'm building against problems I've personally had, not problems I imagine recruiters have.
 
@@ -22,7 +24,8 @@ What I care about in code: knowing which problems need a model and which need a 
 
 ## Currently
 
-- Building KerjaBoard's matching and recommendation layer, after making it GDPR-ready for EU postings in September 2026; shipped the eval-gated Evidence Brief (retrieval-augmented briefs over CV passages) in December 2026
+- Building KerjaBoard's matching and recommendation layer, after making it GDPR-ready for EU postings in September 2026; shipped the eval-gated Evidence Brief (retrieval-augmented briefs over CV passages) in December 2026, plus Anthropic prompt caching and bounded parallelism (3 concurrent) in the fit sweep and CV extraction the same month
+- Building Mensetsu, a Japanese interview coach (SvelteKit web and Capacitor), with on-device mock scoring and browser speech
 - Writing about what the work actually teaches, at [preemz.github.io](https://preemz.github.io)
 - Based in Uppsala, Sweden, working remotely with teams across Asia and Europe
 
