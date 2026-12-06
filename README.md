@@ -2,7 +2,7 @@
 
 I run a recruiting company and build the software it runs on.
 
-By day I'm a founder: Satrio Consulting places talent across the Indonesia-Japan corridor and into EU companies, and KerjaBoard (apply.satriocs.com) is the job board and candidate pipeline I built to run it. It handles CV parsing, candidate scoring, and GDPR compliance for EU postings. All of it runs on Cloudflare Workers with no origin server.
+By day I'm a founder: Satrio Consulting places talent across the Indonesia-Japan corridor and into EU companies, and KerjaBoard (apply.satriocs.com) is the job board and candidate pipeline I built to run it. It handles CV parsing, candidate scoring, and GDPR compliance for EU postings. All of it runs on Cloudflare Workers with no origin server. Its Evidence Brief uses retrieval-augmented generation over scrubbed CV passages to draft recruiter briefs whose every point must cite its passage, shipped behind an evaluation gate.
 
 The unusual part of my path: I started as a software engineer, became a Product Manager at one of Indonesia's largest e-commerce companies, then spent years as a tech recruiter in Tokyo before founding my own firm. So when I build recruiting software, I'm building against problems I've personally had, not problems I imagine recruiters have.
 
@@ -22,7 +22,7 @@ What I care about in code: knowing which problems need a model and which need a 
 
 ## Currently
 
-- Building KerjaBoard's matching and recommendation layer, after making it GDPR-ready for EU postings in September 2026
+- Building KerjaBoard's matching and recommendation layer, after making it GDPR-ready for EU postings in September 2026; shipped the eval-gated Evidence Brief (retrieval-augmented briefs over CV passages) in December 2026
 - Writing about what the work actually teaches, at [preemz.github.io](https://preemz.github.io)
 - Based in Uppsala, Sweden, working remotely with teams across Asia and Europe
 
